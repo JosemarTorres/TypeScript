@@ -13,4 +13,4 @@ interface Product1 {
 
 function newProduct1(product: Product1){}
 
-newProduct({ id: 22, name: "Josse" })
+newProduct1({ id: 22, name: "Josse" })
